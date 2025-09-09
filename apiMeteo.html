@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Application Météo</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <ul>
+        <li>
+          <a href="index.html" title="Accueil">
+            <i class="fas fa-home icon-home"></i>
+          </a>
+        </li>
+        <li>
+          <a href="/arraystips.html" title="Tips Tableau">
+            <i class="fas fa-th icon-grid"></i>
+          </a>
+        </li>
+        <li>
+          <a href="/crud.html" title="CRUD">
+            <i class="fas fa-cogs icon-cogs"></i>
+          </a>
+        </li>
+        <li class="dropdown">
+          <button class="dropbtn" type="button" title="More options">
+            <i class="fa-solid fa-bowl-rice icon-bowl"></i>
+          </button>
+          <div class="dropdown-content">
+            <a href="/modal.html" title="Modal">
+              <i class="fas fa-window-restore icon-modal"> Modal</i>
+            </a>
+            <a href="/cookie.html" title="Cookie">
+              <i class="fas fa-cookie icon-cookie"> Cookie</i>
+            </a>
+            <a href="/tipsCookie.html" title="CookieTips">
+              <i class="fas fa-cookie-bite icon-cookie-bite"> Tips</i>
+            </a>
+          </div>
+        </li>
+        <li>
+          <a href="api.html" class="active" title="API">
+            <i class="fas fa-plug"></i>
+          </a>
+        </li>
+        <li>
+          <a href="aide.html" title="Aide">
+            <i class="fas fa-question-circle"></i>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <h1>
+        <span>Application Météo</span><br />
+        <span>Obtenez la météo actuelle</span>
+      </h1>
+      <p>
+        Entrez le nom d'une ville pour obtenir la météo actuelle. Cette
+        application utilise l'API OpenWeatherMap pour récupérer les données
+        météorologiques.
+      </p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Météo</h2>
+        <input type="text" id="ville" placeholder="Entrez le nom de la ville" />
+        <button onclick="obtenirMeteo()" id="btnMeteo">Obtenir la météo</button>
+        <div class="resultat-meteo" id="resultatMeteo"></div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="footer-content">
+        <h3>Application Météo</h3>
+        <p>&copy; 2023 Application Météo. Tous droits réservés.</p>
+        <p>
+          Développé par Ikonik Dev | API utilisée :
+          <a
+            href="https://openweathermap.org/api"
+            target="_blank"
+            rel="noopener"
+            >OpenWeatherMap</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <script src="assets/apimeteo.js"></script>
+  </body>
+</html>
